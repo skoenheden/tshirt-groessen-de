@@ -150,8 +150,8 @@ caption{caption-side:bottom;text-align:left;font-size:.78rem;color:var(--muted);
 .calc h3{font-size:1.2rem;font-weight:800;margin:0 0 4px !important}
 .calc p{font-size:.88rem;color:var(--muted);margin-bottom:14px !important}
 .calc-row{display:grid;grid-template-columns:2fr 1fr;gap:12px;margin-bottom:14px}
-.calc label{display:flex;flex-direction:column;gap:4px;font-size:.8rem;font-weight:700}
-.calc select,.calc input{font:inherit;font-size:1rem;padding:10px 12px;border:1px solid #aaa;border-radius:8px;background:#fff}
+.calc label{min-width:0;display:flex;flex-direction:column;gap:4px;font-size:.8rem;font-weight:700}
+.calc select,.calc input{min-width:0;width:100%;font:inherit;font-size:1rem;padding:10px 12px;border:1px solid #aaa;border-radius:8px;background:#fff}
 .calc-out{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:16px}
 .calc-out div{background:var(--bg);border-radius:10px;padding:12px 14px}
 .calc-out span{display:block;font-size:.76rem;color:var(--muted)}
@@ -251,6 +251,12 @@ caption{caption-side:bottom;text-align:left;font-size:.78rem;color:var(--muted);
   .calc-row,.calc-out{grid-template-columns:1fr}
   .mobile-cta{display:block;position:fixed;left:10px;right:10px;bottom:10px;z-index:60}
   .mobile-cta a{display:flex;align-items:center;justify-content:center;min-height:48px;border-radius:100px;background:var(--buy);border:1px solid var(--buy-b);color:var(--ink);text-decoration:none;font-weight:800;box-shadow:0 6px 20px rgba(0,0,0,.25)}
+}
+
+@media (max-width:430px){
+  .promo{display:flex;flex-wrap:wrap;justify-content:center;gap:2px 12px}
+  .promo span+span::before{content:none}
+  main,.site-footer{overflow-wrap:anywhere}
 }
 :root{--red:#2563eb;--deal:#dc2626;--navy:#0f172a;--navy2:#1e293b}@media (max-width: 430px) {
   .promo { display: flex; flex-wrap: wrap; justify-content: center; gap: 2px 12px; }
@@ -355,7 +361,7 @@ main, .site-footer { overflow-wrap: anywhere; }
 <footer class="site-footer">
   <div class="wrap">
     <div class="footer-top">
-      <div><b>tshirt-groessen.de</b><p>Größentabellen, Messanleitungen und Umrechnung für T-Shirts und Pullover. Die Produktangebote auf dieser Seite stammen von marmaladeco.com.</p></div>
+      <div><b>tshirt-groessen.de</b><p>Größentabellen, Messanleitungen und Umrechnung für T-Shirts und Pullover. Die Produktangebote auf dieser Seite stammen von marmaladeco.com. tshirt-groessen.de wird von Marmalade Co. (Skønheden i det simple ApS) betrieben.</p></div>
       <nav><a href="/#groessen">Größentabelle</a><a href="/groessentabelle-herren">Herren</a><a href="/groessentabelle-damen">Damen</a><a href="/groessentabelle-kinder">Kinder</a><a href="/t-shirt-groesse-messen">Messen</a><a href="/ratgeber">Ratgeber</a><a href="/ueber-uns">So funktioniert&#x27;s</a><a href="/impressum">Impressum</a><a href="/datenschutz">Datenschutz</a></nav>
     </div>
     <p class="footer-copy">© 2026 tshirt-groessen.de. Alle Preise inkl. MwSt., zzgl. Versand, Stand 15. Dezember 2026. Fruit of the Loom und andere genannte Marken gehören ihren jeweiligen Inhabern.</p>
